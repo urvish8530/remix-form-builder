@@ -22,7 +22,8 @@ export default function App() {
         <Link to="/app" rel="home">
           Home
         </Link>
-        <Link to="/app/additional">Additional page</Link>
+        <Link to="/app/forms">Forms</Link>
+        {/* <Link to="/app/forms/templates">Template</Link> */}
       </NavMenu>
       <Outlet />
     </AppProvider>

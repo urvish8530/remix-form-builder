@@ -1,0 +1,86 @@
+{
+  "categories": [
+    { "id": "all", "label": "All" },
+    { "id": "contact", "label": "Contact" },
+    { "id": "register", "label": "Register" },
+    { "id": "popup", "label": "Popup" },
+    { "id": "booking", "label": "Booking" },
+    { "id": "order", "label": "Order" },
+    { "id": "survey", "label": "Survey" },
+    { "id": "warranty", "label": "Warranty" },
+    { "id": "wholesale", "label": "Wholesale" },
+    { "id": "thirdparty", "label": "Third party" }
+  ],
+  "formTemplates": [
+    {
+      "id": 1,
+      "title": "Contact",
+      "category": "Contact",
+      "description": "Basic contact form",
+      "previewImage": "/images/forms/contact-basic.png"
+    },
+    {
+      "id": 10,
+      "title": "Contactaaa",
+      "category": "Contact",
+      "description": "Basic contact form",
+      "previewImage": "/images/forms/contact-basic.png"
+    },
+    {
+      "id": 2,
+      "title": "Register",
+      "category": "Register",
+      "description": "Allow users to sign up and create an account.",
+      "previewImage": "/images/forms/register.png"
+    },
+    {
+      "id": 3,
+      "title": "Popup",
+      "category": "Popup",
+      "description": "Show popup offers and newsletter subscriptions.",
+      "previewImage": "/images/forms/popup.png"
+    },
+    {
+      "id": 4,
+      "title": "Booking",
+      "category": "Booking",
+      "description": "Enable users to book appointments or services.",
+      "previewImage": "/images/forms/booking.png"
+    },
+    {
+      "id": 5,
+      "title": "Order",
+      "category": "Order",
+      "description": "Capture customer orders and manage sales.",
+      "previewImage": "/images/forms/order.png"
+    },
+    {
+      "id": 6,
+      "title": "Survey",
+      "category": "Survey",
+      "description": "Gather customer opinions and product feedback.",
+      "previewImage": "/images/forms/survey.png"
+    },
+    {
+      "id": 7,
+      "title": "Warranty",
+      "category": "Warranty",
+      "description": "Register warranties and manage product claims.",
+      "previewImage": "/images/forms/warranty.png"
+    },
+    {
+      "id": 8,
+      "title": "Wholesale",
+      "category": "Wholesale",
+      "description": "Manage bulk and wholesale product orders.",
+      "previewImage": "/images/forms/wholesale.png"
+    },
+    {
+      "id": 9,
+      "title": "Third Party",
+      "category": "Third party",
+      "description": "Connect with third-party apps and integrations.",
+      "previewImage": "/images/forms/thirdparty.png"
+    }
+  ]
+}
